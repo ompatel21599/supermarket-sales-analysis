@@ -111,3 +111,10 @@ Initiation → Requirements → Design → Development → Testing → Release
 ✅ Dashboards verified by client
 ✅ Regression model validated (~70% accuracy)
 ✅ Final presentation delivered
+
+📬 Contact
+Om BharatKumar Patel
+
+🔗 LinkedIn
+🐙 GitHub
+⭐ If you found this project helpful, consider giving it a star!
